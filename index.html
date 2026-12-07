@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Central Park</h1>
+<br>
+<p>
+    Welcome to Central Park! We are a cozy place where you can enjoy great coffee and spend time with friends.
+</p>
+<a href="https://www.example.com" target="_blank">About Us |</a>
+
+</body> 
+<a href="https://www.example.com/menu" target="_blank">Menu |</a>
+<a href="https://www.example.com/contact" target="_blank">Contact |</a>
+<a href="https://www.example.com/blog" target="_blank">Order</a>
+<h1>About Us</h1>
+<p>
+    Central Park coffee house were a home for 6 friends loved to drink coffee,hanging out and share their lives for years for the whole world . And we would love for you to make your own   
+</p>
+
+
+<img src="images/img.jpg" alt="" width="450" height="250"/>
+     <h1>Our Menu</h>
+        <h3>Drinks</h3>
+<ul>
+    <li>Espresso</li>
+    <li>Latte</li>
+    <li>Cappuccino</li>
+    <li>Mocha</li>
+    <li>Tea</li>
+    <li>Hot Chocolate</li>
+</ul>
+<br>
+<h1>How to Order</h1  >
+<ul>
+    <li>Choose your drink</li>
+    <li>Fill the form below</li>
+    <li>Press Submit</li>
+</ul>
+ <br>
+<h1>Price</h1>
+<br>
+<label for=""></label>
+<table border="1">
+    <tr>
+        <th>Drink</th>
+        <th>Size</th>
+        <th>Price</th>
+    </tr>
+    <tr>
+        <td>  Espresso  </td>
+        <td>Small</td>
+        <td>$2.50</td>
+    </tr>
+    <tr>
+        <td>Latte</td>
+        <td>Medium</td>
+        <td>$3.50</td>
+    </tr>
+    <tr>
+        <td>Cappuccino</td>
+        <td>Large</td>
+        <td>$4.00</td>
+    </tr>
+    <td>Mocha</td>
+        <td>Small</td>
+        <td>$3.00</td>
+    </tr>
+    <td>Tea</td>
+        <td>Medium</td>
+        <td>$2.00</td>
+    </tr>
+    <td>Hot Chocolate</td>
+        <td>Large</td>
+        <td>$3.00</td>
+    </tr>
+</table>
+<h1>Customer Reviews </h1>
+<br>
+<p>
+    "I love coming to Central Park for my morning coffee. The atmosphere is so cozy and the staff is always friendly!" - Rachel Green   
+</p>
+<p>
+    "The best coffee house in New York ever! ,I get coffee and women both !" - Joey Tribbiani 
+</p>
+<h1>Place your order</h1>
+<form action="submit_form.php" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+    <br>
+    <br>
+<label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" name="quantity" min="1" value="1">
+    <br>
+    <br>
+    <label for="pickup-date">Pickup Date:</label>
+    <input type="date" id="pickup-date" name="pickup-date" required>
+    <br> <br>
+    <label for="drinks">Drinks:</label><select id="drinks" name="drinks" required>
+        <option value="">Select a drink</option>
+        <option value="espresso">Espresso</option>
+        <option value="latte">Latte</option>
+        <option value="cappuccino">Cappuccino</option>
+        <option value="mocha">Mocha</option>
+        <option value="tea">Tea</option>
+        <option value="hot-chocolate">Hot Chocolate</option>
+    </select>
+    <br> <br>
+    <p><span>Suger:</span> <input type="checkbox" id="sugar" name="sugar" value="yes"> </p>
+ <p><span>Milk:</span> <input type="checkbox" id="milk" name="milk" value="yes"> </p>
+ <p><span>Ice:</span> <input type="checkbox"id="ice" name="ice" value="yes"> </p>
+
+  <p><input type="checkbox" id="takeaway" name="takeaway" value="yes">    
+    <label for="takeaway">takeaway:</label> <p> <br>
+    
+    </p>
+<label for="Notes">Notes:</label><br>
+    <textarea id="Notes" name="Notes" rows="8" cols="40"></textarea> </p>
+
+    <input type="submit" value="Send Order"> 
+    <footer>
+        <p>&copy; 2004 Central Park Coffee. All rights reserved.</p>
+    </footer>
+</html>
